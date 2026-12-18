@@ -27,7 +27,7 @@
     "lint-staged": "^16.2.7",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.56.0",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.2.0",
